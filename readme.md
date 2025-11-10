@@ -101,7 +101,7 @@ music-recognition-api/
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/TUSUARIO/MuRecApp
+git clone https://github.com/erick-javier-santana/MuRec-App
 
 # Instalar dependencias
 npm install
