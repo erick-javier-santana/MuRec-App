@@ -5,7 +5,7 @@
 - **Nombre de la App:** MuRec
 - **Asignatura/Profesor:** Desarrollo de Aplicaciones Móviles / M.C. Leonel González Vidales
 - **Periodo/Fecha:** Noviembre 2025
-- **URL del Repositorio:** https://github.com/TU_USUARIO/MuRec
+- **URL del Repositorio:** https://github.com/erick-javier-santana/MuRec-App
 
 ## 2. Descripción del Proyecto
 
