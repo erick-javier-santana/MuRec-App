@@ -1,0 +1,37 @@
+# === Archivos generales ===
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# === Node modules (ambos proyectos) ===
+**/node_modules/
+
+# === Frontend (music-recognition-app) ===
+music-recognition-app/.expo/
+music-recognition-app/.expo-shared/
+music-recognition-app/dist/
+music-recognition-app/web-build/
+music-recognition-app/*.orig.*
+music-recognition-app/*.jks
+music-recognition-app/*.p8
+music-recognition-app/*.p12
+music-recognition-app/*.key
+music-recognition-app/*.mobileprovision
+
+# === Backend (music-recognition-api) ===
+music-recognition-api/uploads/
+music-recognition-api/.env
+music-recognition-api/.env.local
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Screenshots (si no quieres subirlas) ===
+# screenshots/
